@@ -1,0 +1,7 @@
+{
+  "name": "Legal AI Assistant",
+  "description": "An AI-powered assistant designed to streamline court work by providing tools for case summarization, legal term explanation, timeline generation, and document drafting. Built for accuracy, efficiency, and ease of use for legal professionals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
